@@ -1,0 +1,24 @@
+---
+import { SITE, url } from "../data/site";
+const path = Astro.url.pathname;
+const links = [
+  { href: "/", label: "Inicio" },
+  { href: "/notas/", label: "Notas" },
+  { href: "/series/", label: "Series" },
+  { href: "/acerca/", label: "Acerca de" },
+  { href: "/contacto/", label: "Contacto" },
+];
+const active = (h: string) => (h === "/" ? path === url("/") : path.startsWith(url(h)));
+---
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href={url("/")}>
+      <span class="brand-mark" aria-hidden="true">∿</span>
+      <span class="brand-name">{SITE.title}</span>
+      <span class="brand-tag">{SITE.tagline}</span>
+    </a>
+    <nav aria-label="Principal">
+      {links.map((l) => <a href={url(l.href)} aria-current={active(l.href) ? "page" : undefined}>{l.label}</a>)}
+    </nav>
+  </div>
+</header>

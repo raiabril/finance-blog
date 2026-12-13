@@ -1,0 +1,19 @@
+---
+import Base from "../layouts/Base.astro";
+import { SITE, url } from "../data/site";
+---
+<Base title="Contacto" description={`Escríbenos: dudas, errores en los datos o propuestas.`}>
+  <section class="wrap narrow prose">
+    <p class="kicker mono">Contacto</p>
+    <h1>Escríbenos</h1>
+    <p>
+      ¿Has encontrado un error en una cifra, tienes una duda sobre una nota o una idea para la siguiente? Escríbenos a
+      <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. Corregimos los errores con una nota al pie que lo explica.
+    </p>
+    <p class="muted">No respondemos consultas sobre carteras personales: no hacemos asesoramiento.</p>
+    <div class="box">
+      <p class="box-title mono">Suscripción</p>
+      <p>Muy pronto: la carta del domingo y las nuevas notas en tu correo. Mientras tanto, puedes seguirnos por <a href={url("/rss.xml")}>RSS</a>.</p>
+    </div>
+  </section>
+</Base>

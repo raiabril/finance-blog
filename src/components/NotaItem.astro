@@ -1,0 +1,16 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { serieDe, fecha, url } from "../data/site";
+interface Props { nota: CollectionEntry<"notas">; showSerie?: boolean }
+const { nota, showSerie = true } = Astro.props;
+const s = serieDe(nota.data.serie);
+---
+<li class="nota-item">
+  <div class="nota-num mono">{nota.data.numero}</div>
+  <div>
+    {showSerie && s && <a class="kicker" href={url(`/series/${s.id}/`)}>{s.nombre}</a>}
+    <h3><a href={url(`/notas/${nota.id}/`)}>{nota.data.title}</a></h3>
+    <p class="nota-desc">{nota.data.description}</p>
+    <p class="meta mono"><time datetime={nota.data.date.toISOString()}>{fecha(nota.data.date)}</time></p>
+  </div>
+</li>

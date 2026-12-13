@@ -1,0 +1,10 @@
+---
+import { SITE, url } from "../data/site";
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p><strong>{SITE.title}</strong> · {SITE.tagline}. Educación financiera, no asesoramiento: nada de lo publicado es una recomendación de compra o venta.</p>
+    <p class="mono">Datos abiertos (FRED, BIS, BCE, Tesoro de EE. UU.) · <a href={url("/rss.xml")}>RSS</a> · © {year}</p>
+  </div>
+</footer>

@@ -1,0 +1,11 @@
+---
+import { url } from "../data/site";
+import Base from "../layouts/Base.astro";
+---
+<Base title="No encontrada">
+  <section class="wrap narrow">
+    <p class="kicker mono">Error 404</p>
+    <h1>Esta página no existe</h1>
+    <p>Puede que la nota haya cambiado de dirección. <a href={url("/notas/")}>Ver todas las notas →</a></p>
+  </section>
+</Base>

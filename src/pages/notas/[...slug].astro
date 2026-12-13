@@ -1,0 +1,53 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { SITE, serieDe, fecha, minutos, url } from "../../data/site";
+
+export async function getStaticPaths() {
+  const notas = (await getCollection("notas", ({ data }) => import.meta.env.DEV || !data.draft))
+    .sort((a, b) => a.data.date.valueOf() - b.data.date.valueOf());
+  return notas.map((nota, i) => ({ params: { slug: nota.id }, props: { nota, notas } }));
+}
+
+const { nota, notas } = Astro.props;
+const { Content } = await render(nota);
+const d = nota.data;
+const s = serieDe(d.serie);
+const hermanas = notas.filter((n) => n.data.serie === d.serie && n.id !== nota.id);
+const lectura = minutos(nota.body ?? "");
+const permalink = new URL(url(`/notas/${nota.id}/`), Astro.site);
+---
+<Base title={d.title} description={d.description} type="article">
+  <article class="nota wrap narrow">
+    <header class="nota-head">
+      <p class="kicker mono">
+        Nota {d.numero}{s && <> · <a href={url(`/series/${s.id}/`)}>{s.nombre}</a></>}
+      </p>
+      <h1>{d.title}</h1>
+      <dl class="ficha mono">
+        <div><dt>Publicada</dt><dd><time datetime={d.date.toISOString()}>{fecha(d.date)}</time></dd></div>
+        <div><dt>Lectura</dt><dd>{lectura} min</dd></div>
+        {d.datos && <div><dt>Datos</dt><dd>{d.datos}</dd></div>}
+        {d.codigo && <div><dt>Código</dt><dd><a href={d.codigo}>reproducir las cifras</a></dd></div>}
+      </dl>
+      {d.draft && <p class="draft mono">Borrador: no publicado</p>}
+    </header>
+
+    <div class="prose">
+      <Content />
+    </div>
+
+    <footer class="nota-foot">
+      <div class="box cite">
+        <p class="box-title mono">Cómo citar</p>
+        <p>{SITE.title} ({d.date.getFullYear()}). «{d.title}». Nota {d.numero}. <a href={permalink}>{permalink.href}</a></p>
+      </div>
+      {hermanas.length > 0 && s && (
+        <div class="related">
+          <p class="box-title mono">Más de «{s.nombre}»</p>
+          <ul>{hermanas.map((n) => <li><span class="mono">{n.data.numero}</span> <a href={url(`/notas/${n.id}/`)}>{n.data.title}</a></li>)}</ul>
+        </div>
+      )}
+    </footer>
+  </article>
+</Base>

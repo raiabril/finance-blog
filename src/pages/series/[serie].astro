@@ -1,0 +1,23 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import NotaItem from "../../components/NotaItem.astro";
+import { SERIES, url } from "../../data/site";
+
+export function getStaticPaths() {
+  return SERIES.map((s) => ({ params: { serie: s.id }, props: { s } }));
+}
+const { s } = Astro.props;
+const notas = (await getCollection("notas", ({ data }) => (import.meta.env.DEV || !data.draft) && data.serie === s.id))
+  .sort((a, b) => a.data.numero.localeCompare(b.data.numero, "es", { numeric: true }));
+---
+<Base title={s.nombre} description={s.lema}>
+  <section class="wrap narrow">
+    <p class="kicker mono">Serie {s.n}</p>
+    <h1>{s.nombre}</h1>
+    <p class="lede">{s.lema}</p>
+    {notas.length === 0 ? <p class="muted">Las primeras notas de esta serie están en preparación.</p> :
+      <ol class="nota-list">{notas.map((n) => <NotaItem nota={n} showSerie={false} />)}</ol>}
+    <p><a class="more" href={url("/series/")}>← Todas las series</a></p>
+  </section>
+</Base>
