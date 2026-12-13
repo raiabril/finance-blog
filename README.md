@@ -24,3 +24,10 @@ Necesita Node 20 o superior.
 Las notas se escriben y revisan aparte y llegan aquí ya publicadas.
 
 Educación financiera, no asesoramiento.
+
+## Licencia
+
+- **Código** (todo salvo `src/content/`): [MIT](LICENSE).
+- **Contenido** (las notas y sus gráficos, en `src/content/`):
+  [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es). Se puede compartir y adaptar citando la
+  fuente y sin fines comerciales; ver [LICENSE-CONTENT](LICENSE-CONTENT).
