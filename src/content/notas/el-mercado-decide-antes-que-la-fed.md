@@ -5,7 +5,7 @@ date: 2026-12-13
 serie: fed-y-liquidez
 numero: "2.1"
 datos: "FRED, consultados el 13-12-2026"
-draft: true
+draft: false
 ---
 **Desde 1994, en 86 de las 93 decisiones de la Reserva Federal, la letra del Tesoro a 3 meses ya apuntaba en la
 dirección correcta una semana antes.** Desde 2015, en las 33. Intentar adivinar qué hará la Fed es, casi siempre,
@@ -122,4 +122,4 @@ Las columnas de la letra cuentan las 33 decisiones de 2015-2026; la del bono, lo
   reunión según los futuros.
 - En esta serie: *El bono a 2 años, el termómetro de la Fed* (2.3) y *Las cuatro formas de la curva* (2.4).
 
-_Educación financiera, no asesoramiento. Las cifras se reproducen con el código del post y datos públicos de FRED._
+_Educación financiera, no asesoramiento. Todas las cifras salen de datos públicos de la Reserva Federal (FRED, Banco de la Reserva Federal de San Luis), que cualquiera puede descargar gratis._

@@ -1,7 +1,7 @@
 # finance-blog
 
 Código de la web del blog: un cuaderno de investigación sobre mercados (liquidez, Fed, inflación, ciclos y fondos)
-con datos abiertos y gráficos reproducibles. Hecho con [Astro](https://astro.build) y publicado en GitHub Pages por
+con datos abiertos y sus fuentes. Hecho con [Astro](https://astro.build) y publicado en GitHub Pages por
 GitHub Actions (`.github/workflows/deploy.yml`) en cada push a `main`.
 
 ## En local

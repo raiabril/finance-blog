@@ -2,7 +2,7 @@ export const SITE = {
   title: "Liquidez y ciclo", // provisional
   tagline: "Cuaderno de investigación sobre mercados",
   description:
-    "Notas de inversión con datos: liquidez, Fed, inflación, ciclos de mercado y fondos, explicados con datos abiertos, gráficos reproducibles y sus fuentes.",
+    "Notas de inversión con datos: liquidez, Fed, inflación, ciclos de mercado y fondos, explicados con datos abiertos y sus fuentes.",
   email: "contacto@example.com", // TODO: the blog's own address (never a personal one)
 };
 
