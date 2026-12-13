@@ -6,10 +6,14 @@
   "license": "MIT",
   "scripts": {
     "dev": "astro dev",
+    "check": "node scripts/comprobar.mjs",
+    "prebuild": "node scripts/comprobar.mjs",
     "build": "astro build",
     "preview": "astro preview"
   },
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "@astrojs/rss": "4.0.12",
     "@astrojs/sitemap": "3.6.1",

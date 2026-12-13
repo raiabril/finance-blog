@@ -1,7 +1,7 @@
 import { defineCollection, z } from "astro:content";
 import { glob } from "astro/loaders";
 
-// The notes are written and reviewed elsewhere and arrive here already published
+// The notes: one markdown file each, with its charts in img/; `draft: true` keeps one out of the build
 const notas = defineCollection({
   loader: glob({ pattern: "*.md", base: "./src/content/notas" }),
   schema: z.object({
