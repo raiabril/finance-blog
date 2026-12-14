@@ -29,7 +29,12 @@ Usamos cookies de analítica (Google Analytics) para saber qué notas se leen y 
       var v = ev.target && ev.target.getAttribute("data-consent");
       if (!v) return;
       try { localStorage.setItem("ql-consent", v); } catch (e) {}
-      if (window.gtag) window.gtag("consent", "update", { analytics_storage: v === "si" ? "granted" : "denied" });
+      if (window.gtag) {
+        window.gtag("consent", "update", { analytics_storage: v === "si" ? "granted" : "denied" });
+        // the page view of this page went out without consent (a cookieless ping that GA doesn't show in its
+        // reports): count it now that the reader has accepted
+        if (v === "si") window.gtag("event", "page_view");
+      }
       box.hidden = true;
     });
     // "Cambiar las cookies" (privacy page and footer) reopens the notice
