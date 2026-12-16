@@ -1,0 +1,34 @@
+# Querida liquidez
+
+> Notas de inversión con datos: liquidez, Fed, inflación, ciclos de mercado y fondos, explicados con datos abiertos y sus fuentes.
+
+Notas cortas, en español, sobre liquidez, la Fed, la inflación, los ciclos de mercado y los tipos de fondos. Cada nota
+explica una idea con un gráfico, sus límites y sus fuentes (datos públicos de FRED, BIS, BCE y el Tesoro de EE. UU.).
+Educación financiera, no asesoramiento. Contenido bajo licencia CC BY-NC 4.0: se puede citar y compartir indicando la
+fuente y sin fines comerciales.
+
+## Notas
+
+- [2.1 · El mercado decide antes que la Fed](https://queridaliquidez.com/notas/el-mercado-decide-antes-que-la-fed/): La letra a 3 meses acertó la dirección de 86 de las 93 decisiones de la Fed desde 1994. Avisa de la reunión con 2-4 semanas; el bono a 2 años, del giro del ciclo con 2-3 meses. (serie: Liquidez, Fed y mercado)
+- [4.10 · Por qué el bitcoin dejó de seguir a la M2](https://queridaliquidez.com/notas/por-que-el-bitcoin-dejo-de-seguir-a-la-m2/): Desde octubre de 2025 el bitcoin ha caído un 62 % mientras la M2 subía un 6 %. El gráfico famoso mide la liquidez equivocada; la que importa giró en el techo del ciclo del halving. (serie: Refugios)
+
+## Series
+
+- [Liquidez, Fed y mercado](https://queridaliquidez.com/series/fed-y-liquidez/): Cómo se mueve el dinero entre los bancos centrales y los mercados.
+- [Herramientas cuantitativas](https://queridaliquidez.com/series/metodos/): Kalman, GARCH, Markov, Monte Carlo y Bayes, con datos reales.
+- [Inflación y tipos](https://queridaliquidez.com/series/inflacion/): Los cuadrantes, 2022, los tipos reales y el petróleo.
+- [Refugios](https://queridaliquidez.com/series/refugios/): Dólar, oro y bitcoin: de qué protege cada uno.
+- [Episodios del mercado](https://queridaliquidez.com/series/episodios/): La historia que se repite, o no: de 2000 a hoy.
+- [Los tipos de fondos](https://queridaliquidez.com/series/fondos/): Cada categoría en cada entorno de mercado.
+- [Construir una cartera](https://queridaliquidez.com/series/cartera/): Lo que aguanta los datos: reserva, núcleo y táctica.
+- [Escenarios y ventaja](https://queridaliquidez.com/series/escenarios/): Probabilidades, lo que descuenta el mercado y la ventaja.
+- [Aciertos y fallos](https://queridaliquidez.com/series/aciertos-y-fallos/): Lo que dijimos, lo que pasó y lo que aprendimos.
+- [Buffett, leído con datos](https://queridaliquidez.com/series/buffett/): Sus cartas frente a los datos.
+- [La carta del domingo](https://queridaliquidez.com/series/carta/): La semana en los mercados, cada domingo.
+- [Herramientas y datos gratis](https://queridaliquidez.com/series/herramientas/): FRED, BIS y cómo hacerlo uno mismo.
+
+## Más
+
+- [Acerca de](https://queridaliquidez.com/acerca/): cómo se trabaja y qué no es este sitio
+- [RSS](https://queridaliquidez.com/rss.xml)
+- Contacto: contacto@queridaliquidez.com
