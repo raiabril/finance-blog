@@ -1,0 +1,237 @@
+<!DOCTYPE html><html lang="es"> <head><meta charset="utf-8"><script>
+      // the reader's light/dark choice, applied before the first paint (no flash)
+      try { var t = localStorage.getItem("ql-theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+    </script><script>(function(){const gtm = "GTM-NDWCX7T8";
+
+        // Consent Mode v2: everything denied until the reader accepts (RGPD / LSSI); the choice is remembered
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        window.gtag = gtag;
+        var elegido = null;
+        try { elegido = localStorage.getItem("ql-consent"); } catch (e) {}
+        gtag("consent", "default", {
+          ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied",
+          analytics_storage: elegido === "si" ? "granted" : "denied",
+          wait_for_update: 500,
+        });
+        // Google Tag Manager
+        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+        var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+        j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer',gtm);
+      })();</script><meta name="viewport" content="width=device-width, initial-scale=1"><title>Por qué el bitcoin dejó de seguir a la M2 · Querida liquidez</title><meta name="description" content="Desde octubre de 2025 el bitcoin ha caído un 62 % mientras la M2 subía un 6 %. El gráfico famoso mide la liquidez equivocada; la que importa giró en el techo del ciclo del halving."><link rel="canonical" href="https://queridaliquidez.com/notas/por-que-el-bitcoin-dejo-de-seguir-a-la-m2/"><meta property="og:type" content="article"><meta property="og:title" content="Por qué el bitcoin dejó de seguir a la M2 · Querida liquidez"><meta property="og:description" content="Desde octubre de 2025 el bitcoin ha caído un 62 % mientras la M2 subía un 6 %. El gráfico famoso mide la liquidez equivocada; la que importa giró en el techo del ciclo del halving."><meta property="og:url" content="https://queridaliquidez.com/notas/por-que-el-bitcoin-dejo-de-seguir-a-la-m2/"><meta name="twitter:card" content="summary"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Querida liquidez" href="/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap"><link rel="stylesheet" href="/_astro/acerca.CcnBpd2q.css"></head> <body> <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NDWCX7T8" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript> <header class="site-header"> <div class="wrap header-row"> <a class="brand" href="/"> <span class="brand-mark" aria-hidden="true">∿</span> <span class="brand-name">Querida liquidez</span> <span class="brand-tag">Cuaderno de investigación sobre mercados</span> </a> <div class="nav-row"> <nav aria-label="Principal"> <a href="/">Inicio</a><a href="/notas/" aria-current="page">Notas</a><a href="/series/">Series</a><a href="/acerca/">Acerca de</a><a href="/contacto/">Contacto</a> </nav> <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro / oscuro"> <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg> <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"></path></svg> </button> </div> </div> </header> <script>
+  (function () {
+    var b = document.getElementById("theme-toggle");
+    if (!b) return;
+    b.addEventListener("click", function () {
+      var root = document.documentElement;
+      var cur = root.getAttribute("data-theme") ||
+        (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      var next = cur === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("ql-theme", next); } catch (e) {}
+    });
+  })();
+</script> <main class="page">  <article class="nota wrap narrow"> <header class="nota-head"> <p class="kicker mono">
+Nota 4.10 · <a href="/series/refugios/">Refugios</a> </p> <h1>Por qué el bitcoin dejó de seguir a la M2</h1> <dl class="ficha mono"> <div><dt>Publicada</dt><dd><time datetime="2026-12-16T00:00:00.000Z">16 de diciembre de 2026</time></dd></div> <div><dt>Lectura</dt><dd>7 min</dd></div> <div><dt>Datos</dt><dd>FRED y BIS, consultados el 14-12-2026</dd></div>  </dl>   </header> <div class="prose"> <p><strong>Durante 2024 y 2025 circuló por todas partes un gráfico: la M2 de EE. UU. adelantada 70 días, superpuesta al
+bitcoin, lo anticipaba casi al día. Desde el 6 de octubre de 2025 el bitcoin ha caído un 62 %, de 124.700 a 47.700
+dólares, mientras la M2 seguía subiendo un 6 %.</strong> ¿Se ha roto la relación entre el bitcoin y la liquidez? No: se ha roto
+una forma muy simple de medirla.</p>
+<figure id="figura-1"><img alt="El gráfico famoso: la M2 adelantada 70 días «predecía» el bitcoin… hasta octubre de 2025" loading="lazy" decoding="async" fetchpriority="auto" width="1345" height="669" src="/_astro/p002_m2_70d.CbUdc-RJ_Zlvjrf.webp" ><figcaption><span class="fig-n">Figura 1. </span>El gráfico famoso: la M2 adelantada 70 días «predecía» el bitcoin… hasta octubre de 2025</figcaption></figure>
+<h2 id="el-gráfico-famoso-rehecho">El gráfico famoso, rehecho</h2>
+<p>La línea azul es la M2 de EE. UU. (la cantidad de dinero en manos del público: efectivo, depósitos y fondos
+monetarios), desplazada 70 días hacia delante y escalada para que encaje con el precio del bitcoin entre 2023 y
+septiembre de 2025. En ese periodo, la correlación entre las dos curvas es de 0,67. Parece una predicción.</p>
+<p>Pero tiene trampa, y es doble:</p>
+<ul>
+<li><strong>El escalado se elige mirando el resultado.</strong> Se ajustan la escala y el desplazamiento para que las curvas casen en
+el periodo que se enseña. Fuera de él, como se ve en 2022 y desde octubre de 2025, no casan.</li>
+<li><strong>Dos series que suben a la vez se parecen siempre.</strong> La M2 crece casi todos los años; el bitcoin, en sus años buenos,
+también. Comparar niveles que tienen tendencia da correlaciones altas aunque no haya relación. Lo honesto es comparar
+<strong>cambios</strong>: cuánto sube o baja cada uno en el mismo periodo.</li>
+</ul>
+<p>Y en cambios, la relación es débil. Entre 2019 y septiembre de 2025, la correlación entre lo que se mueve el bitcoin en
+tres meses y el crecimiento interanual de la M2 fue de solo <strong>0,16</strong>.</p>
+<h2 id="la-liquidez-que-sí-importa">La liquidez que sí importa</h2>
+<p>La M2 mide dinero, sobre todo depósitos bancarios en EE. UU. Pero el bitcoin no compite por los depósitos de los
+hogares: compite por el <strong>dinero marginal</strong> que busca riesgo en todo el mundo. Esa liquidez se mide mejor con el balance
+de los grandes bancos centrales, en dólares: la liquidez neta de la Fed (su balance menos la cuenta del Tesoro y los
+repos inversos) más los activos del BCE, el Banco de Japón, el Banco Popular de China y el Banco de Inglaterra, con
+datos del BIS.</p>
+<figure id="figura-2"><img alt="Bitcoin y liquidez: variación a 3 meses" loading="lazy" decoding="async" fetchpriority="auto" width="1345" height="818" src="/_astro/p002_liquidez_global.DCFFcV2t_1WiisS.webp" ><figcaption><span class="fig-n">Figura 2. </span>Bitcoin y liquidez: variación a 3 meses</figcaption></figure>
+<p>Con esta medida, la correlación con el bitcoin entre 2019 y septiembre de 2025 sube a <strong>0,45</strong>: casi el triple que con
+la M2. Y desde octubre de 2025 se separa de la M2:</p>
+<ul>
+<li><strong>la M2 de EE. UU. siguió creciendo</strong> entre un 4 % y un 6 % al año;</li>
+<li><strong>la liquidez global en dólares cayó en 10 de los 14 meses</strong> desde el máximo del bitcoin, con el BCE y el Banco de
+Japón retirando dinero y el dólar fuerte encogiendo, al pasarlo a dólares, el balance de los demás.</li>
+</ul>
+<p>La liquidez que ve el bitcoin dejó de crecer justo cuando la M2 seguía al alza. Pero conviene no exagerarlo: desde el
+máximo, la liquidez global en dólares apenas ha cambiado (+0,8 %). Explica la dirección del bitcoin, no una caída del
+62 %. Para eso hacen falta las otras dos piezas.</p>
+<h2 id="el-crédito-en-la-sombra-la-liquidez-apalancada">El crédito en la sombra: la liquidez apalancada</h2>
+<p>Una parte del dinero que llega a los activos de riesgo no sale de los bancos centrales ni de los depósitos, sino del
+<strong>crédito fuera de los bancos</strong>: repos, papel comercial, fondos apalancados, derivados. Es la liquidez que se crea y se
+destruye más deprisa.</p>
+<figure id="figura-3"><img alt="Papel comercial y apalancamiento alrededor del máximo del bitcoin" loading="lazy" decoding="async" fetchpriority="auto" width="1345" height="818" src="/_astro/p002_sombra.BTuwewP7_18E47N.webp" ><figcaption><span class="fig-n">Figura 3. </span>Papel comercial y apalancamiento alrededor del máximo del bitcoin</figcaption></figure>
+<ul>
+<li><strong>El papel comercial,</strong> la deuda a muy corto plazo de las empresas, frenó en primavera y empezó a caer en verano: en
+los tres meses hasta septiembre, un −6 %, y siguió en negativo hasta final de año.</li>
+<li><strong>El subíndice de apalancamiento de la Fed de Chicago,</strong> que mide las condiciones de la financiación apalancada,
+incluida la banca en la sombra, pasó de −0,55 a mediados de 2025 a valores positivos en 2026: las condiciones para
+financiarse con deuda se endurecieron justo durante la caída.</li>
+<li><strong>Dentro del mundo cripto,</strong> el 10 de octubre de 2025 se produjo la mayor liquidación de posiciones apalancadas de su
+historia, por más de 19.000 millones de dólares en un día. Y a finales de octubre hubo tensiones en el mercado de
+repos, hasta el punto de que la Fed anunció que dejaba de reducir su balance a partir del 1 de diciembre.</li>
+</ul>
+<p>El bitcoin es, probablemente, el activo más dependiente de la financiación apalancada: se compra mucho con margen y
+con derivados. Cuando esa financiación se encarece, el efecto es inmediato y amplificado.</p>
+<h2 id="el-ciclo-propio-del-bitcoin">El ciclo propio del bitcoin</h2>
+<p>Queda una tercera pieza, que no tiene que ver con la liquidez: el <strong>halving</strong>, el recorte a la mitad de los bitcoins
+nuevos que se emiten, que ocurre cada cuatro años.</p>
+<figure id="figura-4"><img alt="Tres ciclos del halving: el máximo llega 17-18 meses después" loading="lazy" decoding="async" fetchpriority="auto" width="1345" height="669" src="/_astro/p002_halving.CLlGIOCh_ZuWDVw.webp" ><figcaption><span class="fig-n">Figura 4. </span>Tres ciclos del halving: el máximo llega 17-18 meses después</figcaption></figure>
+<table>
+<thead>
+<tr>
+<th>Halving</th>
+<th>Máximo del ciclo</th>
+<th align="right">Meses después</th>
+<th align="right">Subida hasta el máximo</th>
+<th align="right">Caída posterior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9-jul-2016</td>
+<td>16-dic-2017</td>
+<td align="right">17</td>
+<td align="right">×30</td>
+<td align="right">−84 %</td>
+</tr>
+<tr>
+<td>11-may-2020</td>
+<td>8-nov-2021</td>
+<td align="right">18</td>
+<td align="right">×8</td>
+<td align="right">−77 %</td>
+</tr>
+<tr>
+<td>19-abr-2024</td>
+<td>5-oct-2025</td>
+<td align="right">18</td>
+<td align="right">×2</td>
+<td align="right">−62 % (de momento)</td>
+</tr>
+</tbody>
+</table>
+<p>El máximo de octubre de 2025 llegó, como los dos anteriores, unos 18 meses después del halving. Con tres casos no se
+puede hablar de ley, pero el patrón es demasiado regular para ignorarlo, y es una fuerza que la M2 no recoge. También se
+ve que cada ciclo sube menos que el anterior.</p>
+<h2 id="cómo-encaja-todo">Cómo encaja todo</h2>
+<table>
+<thead>
+<tr>
+<th>Pieza</th>
+<th>Qué dice</th>
+<th>Cuánto explica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M2 de EE. UU.</td>
+<td>Siguió creciendo</td>
+<td>Nada desde octubre de 2025: es la medida equivocada</td>
+</tr>
+<tr>
+<td>Liquidez global en dólares</td>
+<td>Cayendo 10 de 14 meses</td>
+<td>La dirección</td>
+</tr>
+<tr>
+<td>Crédito en la sombra y apalancamiento</td>
+<td>Se endurece justo en el giro</td>
+<td>El golpe inicial y su violencia</td>
+</tr>
+<tr>
+<td>Ciclo del halving</td>
+<td>Máximo a los 18 meses, como siempre</td>
+<td>El momento</td>
+</tr>
+<tr>
+<td>Dólar y tipos largos</td>
+<td>Desde el máximo, dólar +3,6 % y prima por plazo de 0,51 a 0,90 puntos</td>
+<td>El fondo de 2026</td>
+</tr>
+</tbody>
+</table>
+<h2 id="lo-que-no-dice">Lo que no dice</h2>
+<ul>
+<li><strong>Son 14 meses.</strong> Con tan pocos datos no se puede separar cuánto pesa cada pieza; desde octubre de 2025, las
+correlaciones cambian de signo de un mes a otro y no significan nada por sí solas.</li>
+<li><strong>El gráfico famoso suele usar la «M2 global»,</strong> la suma de la M2 de las grandes economías en dólares, que no publica
+ninguna fuente oficial en una sola serie. Aquí se usa la de EE. UU. (FRED). La conclusión de fondo no cambia: comparar
+niveles con tendencia y escalados a mano engaña.</li>
+<li><strong>Que el bitcoin dependa de la liquidez no lo convierte en un indicador de ella.</strong> Es el termómetro más sensible, y por
+eso el que más exagera.</li>
+</ul>
+<h2 id="cómo-usarlo">Cómo usarlo</h2>
+<ol>
+<li><strong>La M2 no es la medida para el bitcoin.</strong> La referencia es la liquidez global de los bancos centrales en dólares y su
+variación a tres meses: si cae, el viento es en contra.</li>
+<li><strong>El dólar y la prima por plazo</strong> (en FRED, <code>DTWEXBGS</code> y <code>THREEFYTP10</code>): un dólar que sube y tipos largos que suben
+drenan la liquidez que llega al riesgo.</li>
+<li><strong>La financiación apalancada:</strong> el subíndice de apalancamiento de la Fed de Chicago (<code>NFCILEVERAGE</code>) y el papel
+comercial (<code>COMPOUT</code>). Cuando se tensan, el bitcoin es de los primeros activos en notarlo.</li>
+<li><strong>El calendario del halving.</strong> El próximo se espera hacia la primavera de 2028.</li>
+</ol>
+<h2 id="fuentes-y-para-seguir-leyendo">Fuentes y para seguir leyendo</h2>
+<ul>
+<li>Federal Reserve Bank of St. Louis, FRED:
+<ul>
+<li><strong>bitcoin:</strong> <a href="https://fred.stlouisfed.org/series/CBBTCUSD">CBBTCUSD</a>, precio de Coinbase;</li>
+<li><strong>M2:</strong> <a href="https://fred.stlouisfed.org/series/WM2NS">WM2NS</a>;</li>
+<li><strong>financiación:</strong> <a href="https://fred.stlouisfed.org/series/COMPOUT">COMPOUT</a> (papel comercial) y
+<a href="https://fred.stlouisfed.org/series/NFCILEVERAGE">NFCILEVERAGE</a> (subíndice de apalancamiento);</li>
+<li><strong>dólar y tipos:</strong> <a href="https://fred.stlouisfed.org/series/DTWEXBGS">DTWEXBGS</a>,
+<a href="https://fred.stlouisfed.org/series/THREEFYTP10">THREEFYTP10</a> y <a href="https://fred.stlouisfed.org/series/DGS10">DGS10</a>;</li>
+<li><strong>para la liquidez neta de la Fed:</strong> WALCL, WTREGEN y RRPONTSYD.</li>
+</ul>
+</li>
+<li>Reserva Federal, comunicado de política monetaria del 29 de octubre de 2025: fin de la reducción del balance a partir
+del 1 de diciembre de 2025.</li>
+<li>Liquidaciones de derivados de criptomonedas del 10 de octubre de 2025: datos agregados de CoinGlass.</li>
+<li>Bank for International Settlements, <em>Central bank total assets</em> (BCE, Banco de Japón, Banco Popular de China y Banco de
+Inglaterra).</li>
+<li>Howell, M. (2020). <em>Capital Wars: The Rise of Global Liquidity</em>. Palgrave Macmillan.</li>
+<li>En esta serie: <em>Bitcoin: el termómetro sin suelo</em> (4.5). Sobre cuándo toca fondo: <em>El bono a 2 años y el suelo del
+mercado</em> (2.3). En la serie de liquidez: <em>La liquidez global: China también
+imprime</em> (2.7).</li>
+</ul>
+<p><em>Educación financiera, no asesoramiento. Todas las cifras salen de datos públicos de la Reserva Federal (FRED) y del
+BIS, que cualquiera puede descargar gratis.</em></p> </div> <footer class="nota-foot"> <div class="box cite"> <p class="box-title mono">Cómo citar</p> <p>Querida liquidez (2026). «Por qué el bitcoin dejó de seguir a la M2». Nota 4.10. <a href="https://queridaliquidez.com/notas/por-que-el-bitcoin-dejo-de-seguir-a-la-m2/">https://queridaliquidez.com/notas/por-que-el-bitcoin-dejo-de-seguir-a-la-m2/</a></p> </div>  </footer> </article>  </main> <footer class="site-footer"> <div class="wrap footer-row"> <p><strong>Querida liquidez</strong> · Cuaderno de investigación sobre mercados. Educación financiera, no asesoramiento: nada de lo publicado es una recomendación de compra o venta.</p> <p class="mono">Datos abiertos (FRED, BIS, BCE, Tesoro de EE. UU.) · <a href="/rss.xml">RSS</a> · © 2026 · Contenido bajo <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license">CC BY-NC 4.0</a> · <a href="/privacidad/">Privacidad y cookies</a></p> </div> </footer> <div class="consent" id="consent" hidden role="dialog" aria-live="polite" aria-label="Cookies de analítica"> <p>
+Usamos cookies de analítica (Google Analytics) para saber qué notas se leen y mejorar el cuaderno. Solo se activan
+    si aceptas. <a href="/privacidad/">Más información</a>.
+</p> <div class="consent-actions"> <button type="button" data-consent="no">Rechazar</button> <button type="button" data-consent="si" class="primary">Aceptar</button> </div> </div> <script>
+  (function () {
+    var box = document.getElementById("consent");
+    var elegido = null;
+    try { elegido = localStorage.getItem("ql-consent"); } catch (e) {}
+    if (!elegido) box.hidden = false;
+    box.addEventListener("click", function (ev) {
+      var v = ev.target && ev.target.getAttribute("data-consent");
+      if (!v) return;
+      try { localStorage.setItem("ql-consent", v); } catch (e) {}
+      if (window.gtag) {
+        window.gtag("consent", "update", { analytics_storage: v === "si" ? "granted" : "denied" });
+        // the page view of this page went out without consent (a cookieless ping that GA doesn't show in its
+        // reports): count it now that the reader has accepted
+        if (v === "si") window.gtag("event", "page_view");
+      }
+      box.hidden = true;
+    });
+    // "Cambiar las cookies" (privacy page and footer) reopens the notice
+    document.addEventListener("click", function (ev) {
+      if (ev.target && ev.target.closest && ev.target.closest("[data-abrir-consent]")) { ev.preventDefault(); box.hidden = false; }
+    });
+  })();
+</script> </body></html>
