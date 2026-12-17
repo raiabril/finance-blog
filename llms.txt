@@ -26,6 +26,7 @@ fuente y sin fines comerciales.
 - [Buffett, leído con datos](https://queridaliquidez.com/series/buffett/): Sus cartas frente a los datos.
 - [La carta del domingo](https://queridaliquidez.com/series/carta/): La semana en los mercados, cada domingo.
 - [Herramientas y datos gratis](https://queridaliquidez.com/series/herramientas/): FRED, BIS y cómo hacerlo uno mismo.
+- [Mercados de predicción](https://queridaliquidez.com/series/prediccion/): Qué precio pone el mercado a cada evento y cuándo fiarse de él.
 
 ## Más
 
