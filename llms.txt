@@ -10,6 +10,7 @@ fuente y sin fines comerciales.
 ## Notas
 
 - [2.1 · El mercado decide antes que la Fed](https://queridaliquidez.com/notas/el-mercado-decide-antes-que-la-fed/): La letra a 3 meses acertó la dirección de 86 de las 93 decisiones de la Fed desde 1994. Avisa de la reunión con 2-4 semanas; el bono a 2 años, del giro del ciclo con 2-3 meses. (serie: Liquidez, Fed y mercado)
+- [2.3 · El bono a 2 años y el suelo del mercado](https://queridaliquidez.com/notas/el-bono-a-2-anos-y-el-suelo-del-mercado/): En las correcciones del S&P 500 con la Fed subiendo, el suelo llegó 0-7 semanas después del máximo del bono a 2 años. En las recesiones, con el crédito. El paro decide cuál de los dos relojes mirar. Con el bitcoin, la misma pauta en 2018 y 2022. (serie: Liquidez, Fed y mercado)
 - [4.10 · Por qué el bitcoin dejó de seguir a la M2](https://queridaliquidez.com/notas/por-que-el-bitcoin-dejo-de-seguir-a-la-m2/): Desde octubre de 2025 el bitcoin ha caído un 62 % mientras la M2 subía un 6 %. El gráfico famoso mide la liquidez equivocada; la que importa giró en el techo del ciclo del halving. (serie: Refugios)
 
 ## Series
